@@ -1,0 +1,13 @@
+hi {
+    return "hello"
+}
+
+function hello() {
+    print("Hello");
+} {
+    bdujashdu
+} {
+    ajdhsufhu
+} {
+    bxusd b
+}

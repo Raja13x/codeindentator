@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Code Indentator Pro</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h1> Code Indentator</h1>
+
+<form method="POST">
+
+<label>Select Language:</label>
+<select name="lang">
+    <option value="python" {% if lang=="python" %}selected{% endif %}>Python</option>
+    <option value="java" {% if lang=="java" %}selected{% endif %}>Java</option>
+    <option value="c" {% if lang=="c" %}selected{% endif %}>C</option>
+    <option value="javascript" {% if lang=="javascript" %}selected{% endif %}>JavaScript</option>
+    <option value="html" {% if lang=="html" %}selected{% endif %}>HTML</option>
+</select>
+
+<br><br>
+
+<textarea name="code" placeholder="Paste messy code here...">{{ source_code }}</textarea>
+
+<br>
+
+<button type="submit">Format Code</button>
+
+</form>
+
+<h2>Formatted Code</h2>
+
+<pre id="output">{{ formatted_code }}</pre>
+
+<br>
+
+<button onclick="copyCode()">Copy</button>
+<br><br>
+<form action="/download" method="POST">
+    <input type="hidden" name="formatted" value="{{ formatted_code }}">
+    <button type="submit">Download</button>
+</form>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>

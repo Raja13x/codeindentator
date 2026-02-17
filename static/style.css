@@ -1,0 +1,31 @@
+body{
+    font-family: Arial;
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+textarea{
+    width: 80%;
+    height: 250px;
+    margin: 20px;
+    padding: 10px;
+    font-family: monospace;
+}
+
+button{
+    padding: 10px 20px;
+    font-size: 18px;
+    background: cyan;
+    border: none;
+    cursor: pointer;
+}
+
+pre{
+    background: black;
+    padding: 20px;
+    width: 80%;
+    margin: auto;
+    text-align: left;
+    overflow-x: auto;
+}
